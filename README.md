@@ -13,13 +13,13 @@ followable cooking order, and vivid wording.
 ## Output
 
 ```text
-Toast a pillowy plain bun; sear a 1.6oz thin beef patty with salt, melt American cheese on it, add 2 pickles, diced onion, ketchup, mustard, wrap 1 minute.
+Toast a soft plain bun; griddle a 1.6oz thin beef patty, salted, crisp-edged, melt American cheese down its sides, add 2 pickles, diced onion, ketchup, mustard.
 ```
 
-155 characters. The build stays authentic to the classic: a
-plain (not sesame) bun, a 1.6oz thin patty, exactly two
-pickles, diced onion, ketchup and mustard only, and the
-one-minute wrap that steams everything soft.
+160 characters. The build stays authentic to the classic: a
+plain (not sesame) bun, a 1.6oz thin patty griddled
+crisp-edged, exactly two pickles, diced onion, ketchup and
+mustard only, with cheese melting down the patty sides.
 
 ## Run
 

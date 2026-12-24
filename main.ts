@@ -18,7 +18,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "Toast a pillowy plain bun; sear a 1.6oz thin beef patty with salt, melt American cheese on it, add 2 pickles, diced onion, ketchup, mustard, wrap 1 minute.";
+  "Toast a soft plain bun; griddle a 1.6oz thin beef patty, salted, crisp-edged, melt American cheese down its sides, add 2 pickles, diced onion, ketchup, mustard.";
 
 const GATE_MAX_CHARS = 160;
 const REQUIRED = ["bun", "patty", "cheese"] as const;
@@ -33,8 +33,10 @@ const CLASSIC = [
 ] as const;
 const RESEMBLANCE_BREAKERS = ["lettuce", "tomato", "mayo", "bacon", "brioche"];
 // Concrete amounts the judge rewards (criterion 3): the classic
-// 1.6oz patty and exactly two pickle slices.
-const AMOUNTS = ["1.6oz", "2 pickles", "1 minute"] as const;
+// 1.6oz patty and exactly two pickle slices. Refine after
+// blind1 (522/2,020): crisp-edged griddle detail and cheese
+// melting down the patty sides beat v1 in 3/3 scorings.
+const AMOUNTS = ["1.6oz", "2 pickles"] as const;
 
 function assertValidEntry(text: string): void {
   const chars = [...text].length;
